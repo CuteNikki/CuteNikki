@@ -8,7 +8,7 @@
 <a href="https://twitch.tv/cutenikki"><picture><source media="(prefers-color-scheme: dark)" srcset="https://stats.niso.moe/badge/twitch?label=Twitch&theme=dark"><img src="https://stats.niso.moe/badge/twitch?label=Twitch&theme=light" alt="Twitch"></picture></a>
 </p>
 
-I build things for the web, Discord and my own home server, from small npm packages to full-stack apps. Most of it is TypeScript on Bun and Next.js, and I design what I build myself. I'm working on a few projects right now and I'm always up for collaborating, so feel free to reach out.
+I build things for the web, Discord and my own home server, from small npm packages to full-stack apps. Most of it is TypeScript on Bun and Next.js, and I design what I build myself. I'm working on a few projects right now and I'm always up to collaborate, so feel free to reach out.
 
 ## Stats
 
