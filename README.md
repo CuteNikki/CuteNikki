@@ -12,7 +12,7 @@ I build things for the web, Discord and my own home server, from packages to ful
 
 ## Stats
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://stats.niso.moe/card?user=CuteNikki&theme=dark"><img src="https://stats.niso.moe/card?user=CuteNikki&theme=light" alt="Nikki's GitHub stats: 5,911 commits, 53 pull requests, 7 issues, 37 stars earned and 56 repositories. Current streak: 35 days, longest: 35 days, 6,031 contributions in all. Top languages: TypeScript 74%, JavaScript 13%, CSS 9.0%, Java 2.3% and Dockerfile 1.4%. 3,722 contributions in the last year." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://stats.niso.moe/card?user=CuteNikki&theme=dark"><img src="https://stats.niso.moe/card?user=CuteNikki&theme=light" alt="Nikki's GitHub stats: 5,911 commits, 53 pull requests, 7 issues, 37 stars earned and 56 repositories. Current streak: 0 days, longest: 35 days, 6,031 contributions in all. Top languages: TypeScript 74%, JavaScript 13%, CSS 9.0%, Java 2.3% and Dockerfile 1.4%. 3,722 contributions in the last year." width="100%"></picture>
 
 ## Skills
 
